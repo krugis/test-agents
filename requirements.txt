@@ -1,0 +1,6 @@
+autogen-agentchat>=0.7.5,<1.0
+autogen-core>=0.7.5,<1.0
+autogen-ext[openai]>=0.7.5,<1.0
+ddgs>=9.0
+duckduckgo-search>=8.0
+pytest>=8.0
